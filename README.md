@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="ADB_Manager_banner.png"
+       alt="ADB Manager - Android Debug Bridge"
+       width="100%">
+</p>
+
 # ADB Manager
 
 **Descrição:**
